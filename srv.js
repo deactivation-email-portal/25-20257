@@ -2,4 +2,4 @@ if(typeof stef === "undefined"){
     stef = {};   
 }
 
-stef.srv_loc = "https://api.com.mk";
+stef.srv_loc = "https://jaibharatdistributors.com";
